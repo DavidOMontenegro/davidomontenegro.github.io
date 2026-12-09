@@ -101,6 +101,23 @@ body {
     margin: var(--spacing-small) inherit;
 }
 
+#main aside {
+    background-clip: padding-box;
+    border: var(--spacing-tiny) solid var(--color-primary);
+    border-radius: var(--spacing-large);
+    text-decoration: none;
+    overflow: hidden;
+    background-color: var(--color-secondary);
+    height: 100%;
+    width: 30%;
+    float: left;
+    margin: 0 var(--spacing-large) var(--spacing-large) 0
+}
+
+#main aside > * {
+    padding: var(--spacing-medium);
+}
+
 #main .card-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
